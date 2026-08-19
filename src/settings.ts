@@ -1,18 +1,18 @@
 import { App, PluginSettingTab, Setting } from 'obsidian';
-import MyPlugin from './main';
+import SynclocationPlugin from './main';
 
-export interface MyPluginSettings {
+export interface SynclocationSettings {
 	mySetting: string;
 }
 
-export const DEFAULT_SETTINGS: MyPluginSettings = {
+export const DEFAULT_SETTINGS: SynclocationSettings = {
 	mySetting: 'default',
 };
 
-export class SampleSettingTab extends PluginSettingTab {
-	plugin: MyPlugin;
+export class SynclocationSettingTab extends PluginSettingTab {
+	plugin: SynclocationPlugin;
 
-	constructor(app: App, plugin: MyPlugin) {
+	constructor(app: App, plugin: SynclocationPlugin) {
 		super(app, plugin);
 		this.plugin = plugin;
 	}
